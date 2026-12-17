@@ -1,8 +1,5 @@
 <h1 align="center">Hello there 👋, I'm Simon Lebeaud</h1>
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=simonlebeaud&label=Profile%20views&color=0e75b6&style=flat" />
-</p>
 
 - 🌱 I’m currently learning **Rust**
 
